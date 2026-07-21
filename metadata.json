@@ -1,0 +1,6 @@
+{
+  "name": "Smart Calculator",
+  "description": "A smart, fully functional calculator app that doubles as a secret secure vault to hide photos, videos, and other information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
